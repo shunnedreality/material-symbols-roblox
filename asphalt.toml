@@ -1,0 +1,11 @@
+[creator]
+type = "user"
+id = 9424456579
+
+[codegen]
+typescript = false
+style = "nested"
+
+[inputs.assets]
+path = "icons/out/**/*"
+output_path = "src"

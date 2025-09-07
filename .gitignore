@@ -1,0 +1,10 @@
+# Project place file
+/material-symbols-roblox.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+api.txt
+icons
+node_modules
